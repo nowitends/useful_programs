@@ -1,0 +1,31 @@
+\begin{tikzpicture}
+    \begin{pgfonlayer}{nodelayer}
+        \node [style=none] (0) at (-0.4000, 0.0000) {};
+        \node [style=none] (1) at (3.6500, 0.0000) {};
+        \node [style=none] (2) at (0.0000, -0.4000) {};
+        \node [style=none] (3) at (0.0000, 3.4500) {};
+        \node [style=none] (4) at (3.8400, 0.0000) {$x$};
+        \node [style=none] (5) at (0.0000, 3.6400) {$y$};
+        \node [style=none] (6) at (0.0000, 0.0000) {};
+        \node [style=none] (7) at (1.0000, 2.0000) {};
+        \node [style=none] (8) at (0.5500, 2.1600) {$\mathbf a$};
+        \node [style=none] (9) at (2.0000, 1.0000) {};
+        \node [style=none] (10) at (3.0000, 3.0000) {};
+        \node [style=none] (11) at (3.2200, 3.1400) {$\mathbf b$};
+        \node [style=punkt] (12) at (0.0000, 0.0000) {};
+        \node [style=none] (13) at (-0.2800, -0.3000) {$(0,0)$};
+        \node [style=punkt] (14) at (1.0000, 2.0000) {};
+        \node [style=none] (15) at (0.7200, 1.7000) {$(1,2)$};
+        \node [style=punkt] (16) at (2.0000, 1.0000) {};
+        \node [style=none] (17) at (1.7200, 0.7000) {$(2,1)$};
+        \node [style=punkt] (18) at (3.0000, 3.0000) {};
+        \node [style=none] (19) at (2.7200, 2.7000) {$(3,3)$};
+        \node [style=none] (20) at (3.7000, 1.0200) {$\mathbf a=\mathbf b=[1,2]$};
+    \end{pgfonlayer}
+    \begin{pgfonlayer}{edgelayer}
+        \draw [style=os] (0.center) to (1.center);
+        \draw [style=os] (2.center) to (3.center);
+        \draw [style=wektor] (6.center) to (7.center);
+        \draw [style=drugi] (9.center) to (10.center);
+    \end{pgfonlayer}
+\end{tikzpicture}

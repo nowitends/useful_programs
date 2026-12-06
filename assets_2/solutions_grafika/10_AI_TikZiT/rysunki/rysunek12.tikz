@@ -1,0 +1,71 @@
+\begin{tikzpicture}
+    \begin{pgfonlayer}{nodelayer}
+        \node [style=none] (0) at (0.0000, 0.0000) {};
+        \node [style=none] (1) at (3.8000, -1.4600) {};
+        \node [style=none] (2) at (4.0100, -1.5200) {$x$};
+        \node [style=none] (3) at (0.0000, 0.0000) {};
+        \node [style=none] (4) at (3.3200, 2.1800) {};
+        \node [style=none] (5) at (3.7300, 2.1200) {$y$};
+        \node [style=none] (6) at (0.0000, 0.0000) {};
+        \node [style=none] (7) at (0.0000, 3.9000) {};
+        \node [style=none] (8) at (0.0000, 4.0500) {$z$};
+        \node [style=none] (9) at (0.0000, 0.0000) {};
+        \node [style=none] (10) at (3.0000, -0.1700) {};
+        \node [style=none] (11) at (3.0000, 2.3500) {};
+        \node [style=none] (12) at (0.0000, 0.0000) {};
+        \node [style=none] (13) at (3.0000, 2.3500) {};
+        \node [style=none] (14) at (1.3500, 1.3500) {$r$};
+        \node [style=none] (15) at (0.9336, -0.3584) {};
+        \node [style=none] (16) at (0.9454, -0.3260) {};
+        \node [style=none] (17) at (0.9560, -0.2933) {};
+        \node [style=none] (18) at (0.9656, -0.2602) {};
+        \node [style=none] (19) at (0.9739, -0.2268) {};
+        \node [style=none] (20) at (0.9812, -0.1931) {};
+        \node [style=none] (21) at (0.9872, -0.1592) {};
+        \node [style=none] (22) at (0.9921, -0.1251) {};
+        \node [style=none] (23) at (0.9959, -0.0909) {};
+        \node [style=none] (24) at (0.9984, -0.0565) {};
+        \node [style=none] (25) at (1.1400, -0.3400) {$\theta$};
+        \node [style=none] (26) at (1.5076, -0.0853) {};
+        \node [style=none] (27) at (1.5096, 0.0356) {};
+        \node [style=none] (28) at (1.5019, 0.1563) {};
+        \node [style=none] (29) at (1.4846, 0.2760) {};
+        \node [style=none] (30) at (1.4577, 0.3939) {};
+        \node [style=none] (31) at (1.4215, 0.5093) {};
+        \node [style=none] (32) at (1.3762, 0.6214) {};
+        \node [style=none] (33) at (1.3221, 0.7295) {};
+        \node [style=none] (34) at (1.2595, 0.8330) {};
+        \node [style=none] (35) at (1.1888, 0.9311) {};
+        \node [style=none] (36) at (1.6200, 0.4900) {$\phi$};
+        \node [style=punkt] (37) at (3.0000, 2.3500) {};
+        \node [style=none] (38) at (2.9600, 2.6500) {$P$};
+        \node [style=punkt] (39) at (3.0000, -0.1700) {};
+        \node [style=none] (40) at (3.3400, -0.4000) {$P_{xy}$};
+    \end{pgfonlayer}
+    \begin{pgfonlayer}{edgelayer}
+        \draw [style=os] (0.center) to (1.center);
+        \draw [style=os] (3.center) to (4.center);
+        \draw [style=os] (6.center) to (7.center);
+        \draw [style=pomoc] (9.center) to (10.center);
+        \draw [style=pomoc] (10.center) to (11.center);
+        \draw [style=wektor] (12.center) to (13.center);
+        \draw [style=kat] (15.center) to (16.center);
+        \draw [style=kat] (16.center) to (17.center);
+        \draw [style=kat] (17.center) to (18.center);
+        \draw [style=kat] (18.center) to (19.center);
+        \draw [style=kat] (19.center) to (20.center);
+        \draw [style=kat] (20.center) to (21.center);
+        \draw [style=kat] (21.center) to (22.center);
+        \draw [style=kat] (22.center) to (23.center);
+        \draw [style=kat] (23.center) to (24.center);
+        \draw [style=kat] (26.center) to (27.center);
+        \draw [style=kat] (27.center) to (28.center);
+        \draw [style=kat] (28.center) to (29.center);
+        \draw [style=kat] (29.center) to (30.center);
+        \draw [style=kat] (30.center) to (31.center);
+        \draw [style=kat] (31.center) to (32.center);
+        \draw [style=kat] (32.center) to (33.center);
+        \draw [style=kat] (33.center) to (34.center);
+        \draw [style=kat] (34.center) to (35.center);
+    \end{pgfonlayer}
+\end{tikzpicture}

@@ -1,0 +1,21 @@
+\begin{tikzpicture}
+    \begin{pgfonlayer}{nodelayer}
+        \node [style=none] (0) at (0.0000, 0.0000) {};
+        \node [style=none] (1) at (4.5000, 2.0000) {};
+        \node [style=punkt] (2) at (0.0000, 0.0000) {};
+        \node [style=none] (3) at (0.0000, -0.4000) {$P_1=(1,1)$};
+        \node [style=punkt] (4) at (4.5000, 2.0000) {};
+        \node [style=none] (5) at (4.7500, 2.3600) {$P_2=(4,5)$};
+        \node [style=wyroznienie] (6) at (2.2500, 1.0000) {};
+        \node [style=none] (7) at (2.4300, 0.5700) {$M=(5/2,3)$};
+        \node [style=none] (8) at (1.0500, 0.6700) {};
+        \node [style=none] (9) at (1.2000, 0.3300) {};
+        \node [style=none] (10) at (3.3000, 1.6700) {};
+        \node [style=none] (11) at (3.4500, 1.3300) {};
+    \end{pgfonlayer}
+    \begin{pgfonlayer}{edgelayer}
+        \draw [style=odcinek] (0.center) to (1.center);
+        \draw [style=skala] (8.center) to (9.center);
+        \draw [style=skala] (10.center) to (11.center);
+    \end{pgfonlayer}
+\end{tikzpicture}

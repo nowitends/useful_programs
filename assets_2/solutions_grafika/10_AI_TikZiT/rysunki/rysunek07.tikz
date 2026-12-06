@@ -1,0 +1,41 @@
+\begin{tikzpicture}
+    \begin{pgfonlayer}{nodelayer}
+        \node [style=none] (0) at (0.0000, 0.0000) {};
+        \node [style=none] (1) at (3.6000, -1.3800) {};
+        \node [style=none] (2) at (3.8300, -1.5000) {$x$};
+        \node [style=none] (3) at (0.0000, 0.0000) {};
+        \node [style=none] (4) at (3.1800, 2.1800) {};
+        \node [style=none] (5) at (3.4000, 2.3500) {$y$};
+        \node [style=none] (6) at (0.0000, 0.0000) {};
+        \node [style=none] (7) at (0.0000, 4.3500) {};
+        \node [style=none] (8) at (0.0000, 4.5600) {$z$};
+        \node [style=none] (9) at (1.5600, -0.6000) {};
+        \node [style=none] (10) at (3.1800, 0.5100) {};
+        \node [style=none] (11) at (1.6200, 1.1100) {};
+        \node [style=none] (12) at (3.1800, 0.5100) {};
+        \node [style=none] (13) at (3.1800, 3.7100) {};
+        \node [style=none] (14) at (3.1800, 3.7100) {};
+        \node [style=none] (15) at (0.0000, 3.2000) {};
+        \node [style=punkt] (16) at (3.1800, 3.7100) {};
+        \node [style=none] (17) at (3.9400, 3.9600) {$P=(2,3,4)$};
+        \node [style=punkt] (18) at (3.1800, 0.5100) {};
+        \node [style=none] (19) at (3.8300, 0.2100) {$(2,3,0)$};
+        \node [style=punkt] (20) at (1.5600, -0.6000) {};
+        \node [style=none] (21) at (1.5600, -0.8500) {$2$};
+        \node [style=punkt] (22) at (1.6200, 1.1100) {};
+        \node [style=none] (23) at (1.5000, 1.3600) {$3$};
+        \node [style=punkt] (24) at (0.0000, 3.2000) {};
+        \node [style=none] (25) at (-0.2500, 3.2000) {$4$};
+        \node [style=punkt] (26) at (0.0000, 0.0000) {};
+        \node [style=none] (27) at (-0.1900, -0.2500) {$O$};
+    \end{pgfonlayer}
+    \begin{pgfonlayer}{edgelayer}
+        \draw [style=os] (0.center) to (1.center);
+        \draw [style=os] (3.center) to (4.center);
+        \draw [style=os] (6.center) to (7.center);
+        \draw [style=pomoc] (9.center) to (10.center);
+        \draw [style=pomoc] (10.center) to (11.center);
+        \draw [style=pomoc] (12.center) to (13.center);
+        \draw [style=pomoc] (14.center) to (15.center);
+    \end{pgfonlayer}
+\end{tikzpicture}

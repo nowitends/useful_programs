@@ -1,0 +1,49 @@
+\begin{tikzpicture}
+    \begin{pgfonlayer}{nodelayer}
+        \node [style=none] (0) at (3.5500, -0.7600) {};
+        \node [style=none] (1) at (5.1500, 0.3700) {};
+        \node [style=none] (2) at (1.6000, 1.1300) {};
+        \node [style=none] (3) at (0.9200, 2.9800) {};
+        \node [style=none] (4) at (4.4700, 2.2200) {};
+        \node [style=none] (5) at (6.0700, 3.3500) {};
+        \node [style=none] (6) at (2.5200, 4.1100) {};
+        \node [style=none] (7) at (0.9200, 2.9800) {};
+        \node [style=none] (8) at (3.5500, -0.7600) {};
+        \node [style=none] (9) at (4.4700, 2.2200) {};
+        \node [style=none] (10) at (1.6000, 1.1300) {};
+        \node [style=none] (11) at (2.5200, 4.1100) {};
+        \node [style=none] (12) at (5.1500, 0.3700) {};
+        \node [style=none] (13) at (6.0700, 3.3500) {};
+        \node [style=none] (14) at (0.0000, 0.0000) {};
+        \node [style=none] (15) at (3.5500, -0.7600) {};
+        \node [style=none] (16) at (2.5500, -0.7100) {$\mathbf b$};
+        \node [style=none] (17) at (0.0000, 0.0000) {};
+        \node [style=none] (18) at (1.6000, 1.1300) {};
+        \node [style=none] (19) at (1.3900, 0.7800) {$\mathbf c$};
+        \node [style=none] (20) at (0.0000, 0.0000) {};
+        \node [style=none] (21) at (0.9200, 2.9800) {};
+        \node [style=none] (22) at (0.4200, 2.4200) {$\mathbf a$};
+        \node [style=none] (23) at (0.0000, 0.0000) {};
+        \node [style=none] (24) at (0.0000, 3.3400) {};
+        \node [style=none] (25) at (-0.5200, 3.5500) {$\mathbf b\times\mathbf c$};
+        \node [style=none] (26) at (0.9200, 2.9800) {};
+        \node [style=none] (27) at (0.0000, 2.9800) {};
+        \node [style=none] (28) at (-0.3100, 1.5000) {$h$};
+    \end{pgfonlayer}
+    \begin{pgfonlayer}{edgelayer}
+        \draw [style=pomoc] (0.center) to (1.center);
+        \draw [style=pomoc] (1.center) to (2.center);
+        \draw [style=odcinek] (3.center) to (4.center);
+        \draw [style=odcinek] (4.center) to (5.center);
+        \draw [style=odcinek] (5.center) to (6.center);
+        \draw [style=odcinek] (6.center) to (7.center);
+        \draw [style=odcinek] (8.center) to (9.center);
+        \draw [style=pomoc] (10.center) to (11.center);
+        \draw [style=odcinek] (12.center) to (13.center);
+        \draw [style=wektor] (14.center) to (15.center);
+        \draw [style=drugi] (17.center) to (18.center);
+        \draw [style=wektor] (20.center) to (21.center);
+        \draw [style=wynik] (23.center) to (24.center);
+        \draw [style=pomoc] (26.center) to (27.center);
+    \end{pgfonlayer}
+\end{tikzpicture}

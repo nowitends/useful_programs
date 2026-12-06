@@ -1,0 +1,55 @@
+\begin{tikzpicture}
+    \begin{pgfonlayer}{nodelayer}
+        \node [style=none] (0) at (3.4500, -0.7600) {};
+        \node [style=none] (1) at (5.1200, 0.2900) {};
+        \node [style=none] (2) at (1.6700, 1.0500) {};
+        \node [style=none] (3) at (3.4500, -0.7600) {};
+        \node [style=none] (4) at (3.9700, 2.1900) {};
+        \node [style=none] (5) at (0.5200, 2.9500) {};
+        \node [style=none] (6) at (2.1900, 4.0000) {};
+        \node [style=none] (7) at (1.6700, 1.0500) {};
+        \node [style=none] (8) at (3.9700, 2.1900) {};
+        \node [style=none] (9) at (5.6400, 3.2400) {};
+        \node [style=none] (10) at (2.1900, 4.0000) {};
+        \node [style=none] (11) at (5.1200, 0.2900) {};
+        \node [style=none] (12) at (5.6400, 3.2400) {};
+        \node [style=none] (13) at (3.4500, -0.7600) {};
+        \node [style=none] (14) at (1.6700, 1.0500) {};
+        \node [style=none] (15) at (0.5200, 2.9500) {};
+        \node [style=none] (16) at (3.4500, -0.7600) {};
+        \node [style=none] (17) at (0.0000, 0.0000) {};
+        \node [style=none] (18) at (3.4500, -0.7600) {};
+        \node [style=none] (19) at (2.0000, -0.6600) {$\mathbf a$};
+        \node [style=punkt] (20) at (3.4500, -0.7600) {};
+        \node [style=none] (21) at (3.6000, -0.9600) {$A$};
+        \node [style=none] (22) at (0.0000, 0.0000) {};
+        \node [style=none] (23) at (1.6700, 1.0500) {};
+        \node [style=none] (24) at (1.2500, 0.2500) {$\mathbf b$};
+        \node [style=punkt] (25) at (1.6700, 1.0500) {};
+        \node [style=none] (26) at (1.7900, 1.3400) {$B$};
+        \node [style=none] (27) at (0.0000, 0.0000) {};
+        \node [style=none] (28) at (0.5200, 2.9500) {};
+        \node [style=none] (29) at (0.0800, 1.7600) {$\mathbf c$};
+        \node [style=punkt] (30) at (0.5200, 2.9500) {};
+        \node [style=none] (31) at (0.4600, 3.2000) {$C$};
+        \node [style=punkt] (32) at (0.0000, 0.0000) {};
+        \node [style=none] (33) at (-0.2200, -0.2200) {$O$};
+    \end{pgfonlayer}
+    \begin{pgfonlayer}{edgelayer}
+        \draw [style=pomoc] (0.center) to (1.center);
+        \draw [style=pomoc] (1.center) to (2.center);
+        \draw [style=pomoc] (3.center) to (4.center);
+        \draw [style=pomoc] (4.center) to (5.center);
+        \draw [style=pomoc] (5.center) to (6.center);
+        \draw [style=pomoc] (6.center) to (7.center);
+        \draw [style=pomoc] (8.center) to (9.center);
+        \draw [style=pomoc] (9.center) to (10.center);
+        \draw [style=pomoc] (11.center) to (12.center);
+        \draw [style=odcinek] (13.center) to (14.center);
+        \draw [style=odcinek] (14.center) to (15.center);
+        \draw [style=odcinek] (15.center) to (16.center);
+        \draw [style=wektor] (17.center) to (18.center);
+        \draw [style=wektor] (22.center) to (23.center);
+        \draw [style=wektor] (27.center) to (28.center);
+    \end{pgfonlayer}
+\end{tikzpicture}

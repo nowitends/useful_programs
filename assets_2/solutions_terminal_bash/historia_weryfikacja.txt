@@ -1,0 +1,8 @@
+    1  source ./parzyste.sh
+    2  source ./parzyste.sh
+    3  source ./dane.sh < ./wejscie20.txt
+    4  source ./dane.sh < ./wejscie08.txt
+    5  sleep() { :; }
+    6  source ./eksperyment.sh
+    7  source ./rakieta.sh
+    8  history > historia_weryfikacja.txt

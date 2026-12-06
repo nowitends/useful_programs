@@ -1,0 +1,51 @@
+    1  pwd
+    2  ls
+    3  mkdir -p lista_bash
+    4  cd lista_bash
+    5  pwd
+    6  cd ..
+    7  pwd
+    8  cd lista_bash
+    9  pwd
+   10  mkdir -p dane
+   11  ls
+   12  touch notatka.txt
+   13  echo "Eksperyment fizyczny" > notatka.txt
+   14  cat notatka.txt
+   15  echo "Pomiar numer 1" >> notatka.txt
+   16  echo "Temperatura: 20 C" >> notatka.txt
+   17  cat notatka.txt
+   18  echo "Temperatura pomiaru numer 2: 27 C" >> notatka.txt
+   19  cat notatka.txt
+   20  cp notatka.txt dane/kopia.txt
+   21  mv dane/kopia.txt dane/eksperyment.txt
+   22  ls -l dane
+   23  cat dane/eksperyment.txt
+   24  ls dane/*.txt
+   25  echo 20 > droga.txt
+   26  echo 5 > czas.txt
+   27  d=$(<droga.txt)
+   28  t=$(<czas.txt)
+   29  v=$((d / t))
+   30  echo "Predkosc: $v m/s"
+   31  echo "Start"; sleep 2; echo "Czekaj"; sleep 2; echo "Pobudka"
+   32  bash eksperyment.sh
+   33  chmod u+x eksperyment.sh
+   34  ./eksperyment.sh
+   35  for i in 1 2 3; do echo "Pomiar $i"; done
+   36  mkdir -p pomiary
+   37  for i in {01..99} 100; do touch "pomiary/$i.txt"; done
+   38  ls pomiary
+   39  ls -1 pomiary | wc -l
+   40  chmod u+x parzyste.sh
+   41  ./parzyste.sh
+   42  cat parzyste.txt
+   43  chmod u+x rakieta.sh
+   44  ./rakieta.sh
+   45  chmod u+x dane.sh
+   46  ./dane.sh
+   47  Kowalski
+   48  20
+   49  cat dane.txt
+   50  cd ..
+   51  history > historia.txt

@@ -1,0 +1,52 @@
+\begin{tikzpicture}
+    \begin{pgfonlayer}{nodelayer}
+        \node [style=none] (0) at (-0.5000, 0.0000) {};
+        \node [style=none] (1) at (3.7000, 0.0000) {};
+        \node [style=none] (2) at (0.0000, -0.5000) {};
+        \node [style=none] (3) at (0.0000, 4.6000) {};
+        \node [style=none] (4) at (3.8900, 0.0000) {$x$};
+        \node [style=none] (5) at (0.0000, 4.7900) {$y$};
+        \node [style=none] (6) at (1.0000, -0.0800) {};
+        \node [style=none] (7) at (1.0000, 0.0800) {};
+        \node [style=none] (8) at (-0.0800, 1.0000) {};
+        \node [style=none] (9) at (0.0800, 1.0000) {};
+        \node [style=none] (10) at (1.0000, -0.2800) {$1$};
+        \node [style=none] (11) at (-0.3000, 1.0000) {$1$};
+        \node [style=none] (12) at (2.0000, -0.0800) {};
+        \node [style=none] (13) at (2.0000, 0.0800) {};
+        \node [style=none] (14) at (-0.0800, 2.0000) {};
+        \node [style=none] (15) at (0.0800, 2.0000) {};
+        \node [style=none] (16) at (2.0000, -0.2800) {$2$};
+        \node [style=none] (17) at (-0.3000, 2.0000) {$2$};
+        \node [style=none] (18) at (3.0000, -0.0800) {};
+        \node [style=none] (19) at (3.0000, 0.0800) {};
+        \node [style=none] (20) at (-0.0800, 3.0000) {};
+        \node [style=none] (21) at (0.0800, 3.0000) {};
+        \node [style=none] (22) at (3.0000, -0.2800) {$3$};
+        \node [style=none] (23) at (-0.3000, 3.0000) {$3$};
+        \node [style=none] (24) at (-0.0800, 4.0000) {};
+        \node [style=none] (25) at (0.0800, 4.0000) {};
+        \node [style=none] (26) at (-0.3000, 4.0000) {$4$};
+        \node [style=none] (27) at (0.0000, 0.0000) {};
+        \node [style=none] (28) at (3.0000, 4.0000) {};
+        \node [style=none] (29) at (2.2000, 3.5000) {$\mathbf a$};
+        \node [style=none] (30) at (0.0000, 4.0000) {};
+        \node [style=none] (31) at (3.0000, 4.0000) {};
+        \node [style=none] (32) at (3.0000, 0.0000) {};
+        \node [style=none] (33) at (2.3700, 4.4500) {$\lVert\mathbf a\rVert=5$};
+    \end{pgfonlayer}
+    \begin{pgfonlayer}{edgelayer}
+        \draw [style=os] (0.center) to (1.center);
+        \draw [style=os] (2.center) to (3.center);
+        \draw [style=skala] (6.center) to (7.center);
+        \draw [style=skala] (8.center) to (9.center);
+        \draw [style=skala] (12.center) to (13.center);
+        \draw [style=skala] (14.center) to (15.center);
+        \draw [style=skala] (18.center) to (19.center);
+        \draw [style=skala] (20.center) to (21.center);
+        \draw [style=skala] (24.center) to (25.center);
+        \draw [style=wektor] (27.center) to (28.center);
+        \draw [style=pomoc] (30.center) to (31.center);
+        \draw [style=pomoc] (31.center) to (32.center);
+    \end{pgfonlayer}
+\end{tikzpicture}

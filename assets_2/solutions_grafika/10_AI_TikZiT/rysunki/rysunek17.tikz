@@ -1,0 +1,47 @@
+\begin{tikzpicture}
+    \begin{pgfonlayer}{nodelayer}
+        \node [style=none] (0) at (0.0000, 0.0000) {};
+        \node [style=none] (1) at (3.1000, -0.9500) {};
+        \node [style=none] (2) at (3.3500, -1.0500) {$\mathbf a$};
+        \node [style=none] (3) at (0.0000, 0.0000) {};
+        \node [style=none] (4) at (2.6500, 1.0000) {};
+        \node [style=none] (5) at (2.8300, 1.1800) {$\mathbf b$};
+        \node [style=none] (6) at (0.0000, 0.0000) {};
+        \node [style=none] (7) at (0.0000, 2.7000) {};
+        \node [style=none] (8) at (0.8600, 2.5700) {$\mathbf a\times\mathbf b$};
+        \node [style=none] (9) at (0.0000, 0.0000) {};
+        \node [style=none] (10) at (0.0000, -2.0000) {};
+        \node [style=none] (11) at (0.8600, -1.9200) {$\mathbf b\times\mathbf a$};
+        \node [style=none] (12) at (3.1000, -0.9500) {};
+        \node [style=none] (13) at (5.7500, 0.0500) {};
+        \node [style=none] (14) at (2.6500, 1.0000) {};
+        \node [style=none] (15) at (0.8607, -0.2631) {};
+        \node [style=none] (16) at (0.8776, -0.1996) {};
+        \node [style=none] (17) at (0.8898, -0.1349) {};
+        \node [style=none] (18) at (0.8973, -0.0696) {};
+        \node [style=none] (19) at (0.9000, -0.0038) {};
+        \node [style=none] (20) at (0.8979, 0.0619) {};
+        \node [style=none] (21) at (0.8909, 0.1273) {};
+        \node [style=none] (22) at (0.8793, 0.1921) {};
+        \node [style=none] (23) at (0.8629, 0.2558) {};
+        \node [style=none] (24) at (0.8419, 0.3181) {};
+        \node [style=none] (25) at (1.1800, 0.0400) {$\theta$};
+    \end{pgfonlayer}
+    \begin{pgfonlayer}{edgelayer}
+        \draw [style=wektor] (0.center) to (1.center);
+        \draw [style=drugi] (3.center) to (4.center);
+        \draw [style=wynik] (6.center) to (7.center);
+        \draw [style=wynik] (9.center) to (10.center);
+        \draw [style=pomoc] (12.center) to (13.center);
+        \draw [style=pomoc] (13.center) to (14.center);
+        \draw [style=kat] (15.center) to (16.center);
+        \draw [style=kat] (16.center) to (17.center);
+        \draw [style=kat] (17.center) to (18.center);
+        \draw [style=kat] (18.center) to (19.center);
+        \draw [style=kat] (19.center) to (20.center);
+        \draw [style=kat] (20.center) to (21.center);
+        \draw [style=kat] (21.center) to (22.center);
+        \draw [style=kat] (22.center) to (23.center);
+        \draw [style=kat] (23.center) to (24.center);
+    \end{pgfonlayer}
+\end{tikzpicture}

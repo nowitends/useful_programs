@@ -1,0 +1,21 @@
+\begin{tikzpicture}
+    \begin{pgfonlayer}{nodelayer}
+        \node [style=none] (0) at (0.0000, 0.0000) {};
+        \node [style=none] (1) at (4.0000, 2.0000) {};
+        \node [style=none] (2) at (2.0000, 1.4000) {$\overrightarrow{P_1P_2}$};
+        \node [style=none] (3) at (0.0000, 0.0000) {};
+        \node [style=none] (4) at (4.0000, 0.0000) {};
+        \node [style=none] (5) at (4.0000, 2.0000) {};
+        \node [style=none] (6) at (2.0000, -0.2500) {$x_2-x_1$};
+        \node [style=none] (7) at (4.5800, 1.0000) {$y_2-y_1$};
+        \node [style=punkt] (8) at (0.0000, 0.0000) {};
+        \node [style=none] (9) at (-0.1800, -0.3100) {$P_1$};
+        \node [style=punkt] (10) at (4.0000, 2.0000) {};
+        \node [style=none] (11) at (4.1800, 2.2400) {$P_2$};
+    \end{pgfonlayer}
+    \begin{pgfonlayer}{edgelayer}
+        \draw [style=wektor] (0.center) to (1.center);
+        \draw [style=pomoc] (3.center) to (4.center);
+        \draw [style=pomoc] (4.center) to (5.center);
+    \end{pgfonlayer}
+\end{tikzpicture}

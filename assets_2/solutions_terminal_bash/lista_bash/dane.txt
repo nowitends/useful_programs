@@ -1,0 +1,2 @@
+Nazwisko: Kowalski
+Wiek: 20

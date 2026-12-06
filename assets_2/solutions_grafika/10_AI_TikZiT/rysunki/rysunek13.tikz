@@ -1,0 +1,31 @@
+\begin{tikzpicture}
+    \begin{pgfonlayer}{nodelayer}
+        \node [style=none] (0) at (-0.4000, 0.0000) {};
+        \node [style=none] (1) at (3.8500, 0.0000) {};
+        \node [style=none] (2) at (0.0000, -0.4800) {};
+        \node [style=none] (3) at (0.0000, 3.6000) {};
+        \node [style=none] (4) at (4.0400, 0.0000) {$x$};
+        \node [style=none] (5) at (0.0000, 3.7900) {$y$};
+        \node [style=none] (6) at (0.0000, 0.0000) {};
+        \node [style=none] (7) at (2.0000, 1.0000) {};
+        \node [style=none] (8) at (2.1700, 0.7100) {$\mathbf a$};
+        \node [style=none] (9) at (0.0000, 0.0000) {};
+        \node [style=none] (10) at (1.0000, 2.0000) {};
+        \node [style=none] (11) at (0.6200, 2.1800) {$\mathbf b$};
+        \node [style=none] (12) at (0.0000, 0.0000) {};
+        \node [style=none] (13) at (3.0000, 3.0000) {};
+        \node [style=none] (14) at (3.5500, 3.1600) {$\mathbf a+\mathbf b$};
+        \node [style=none] (15) at (2.0000, 1.0000) {};
+        \node [style=none] (16) at (3.0000, 3.0000) {};
+        \node [style=none] (17) at (1.0000, 2.0000) {};
+    \end{pgfonlayer}
+    \begin{pgfonlayer}{edgelayer}
+        \draw [style=os] (0.center) to (1.center);
+        \draw [style=os] (2.center) to (3.center);
+        \draw [style=wektor] (6.center) to (7.center);
+        \draw [style=drugi] (9.center) to (10.center);
+        \draw [style=wynik] (12.center) to (13.center);
+        \draw [style=pomoc] (15.center) to (16.center);
+        \draw [style=pomoc] (16.center) to (17.center);
+    \end{pgfonlayer}
+\end{tikzpicture}

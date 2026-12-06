@@ -1,0 +1,4 @@
+Eksperyment fizyczny
+Pomiar numer 1
+Temperatura: 20 C
+Temperatura pomiaru numer 2: 27 C
