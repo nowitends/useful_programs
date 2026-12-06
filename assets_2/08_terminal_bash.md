@@ -1,15 +1,13 @@
-# 2. Terminal, WSL, VS Code i środowiska chmurowe
+# 08. Terminal i Bash
 
-W tym bloku przechodzimy od pracy wyłącznie w przeglądarce do pracy z **prawdziwym środowiskiem roboczym**.
+W tym bloku przechodzimy od pracy wyłącznie w przeglądarce do pracy z **prawdziwym środowiskiem roboczym**, gdzie z klawiatury wydajemy polecenia komputerowi. Poznamy **terminal**, czyli interfejs tekstowy, oraz **Bash**, czyli popularną powłokę (program interpretujący polecenia) używaną w systemach Linux.
 
 Poznamy:
 
 | Narzędzie | Do czego służy? |
 | --- | --- |
 | **terminal** | tekstowy sposób wydawania poleceń komputerowi |
-| **Bash** | popularna powłoka używana w systemach Linux |
-| **WSL** | Linux uruchomiony wewnątrz Windows |
-| **Visual Studio Code (VS Code)** | edytor kodu i plików projektu, który integruje się z terminaliem |
+| **Bash** | popularna powłoka (czyli program interpretujący polecenia) używana w systemach Linux |
 
 ---
 
@@ -17,12 +15,17 @@ Poznamy:
 
 ## Co to jest terminal?
 
-**Terminal** to interfejs tekstowy, przez który wydajemy komputerowi polecenia.
+**Terminal** to interfejs tekstowy, przez który wydajemy komputerowi polecenia. By go uruchomić, klikamy w ikonę terminala lub używamy skrótu `Ctrl + Alt + T`.
 
-Zamiast kliknąć folder i wybrać „Nowy plik”, możemy napisać:
+Nie masz linukowego terminala? Możesz zainstować Linuxa, korzystając ze sklepu Microsoft Store (np. Ubuntu, link: https://apps.microsoft.com/detail/9pdxgncfsczv) albo użyć środowiska chmurowego GitHub Codespaces, które działa w przeglądarce. To pierwsze rozwiązanie daje taką zubożoną wersję Linuxa w Windows, ale pozwala korzystać z typowych narzędzi linuksowych, takich jak Bash, Python, Git czy kompilatory. Drugie rozwiązanie działa w przeglądarce i jest w pełni funkcjonalnym Linuxem (by go użyć, musisz w otwartym Codespace / VS Code kliknąć w ikonę Terminala, która znajduje się w dolnym pasku obok Problems, Output, Debug Console...).
+
+Zamiast kliknąć folder i wybrać „Nowy plik”, możemy w terminalu napisać:
 
 ~~~bash
 mkdir wyniki
+~~~
+
+~~~bash
 touch wyniki/raport.txt
 ~~~
 
@@ -45,7 +48,7 @@ Te trzy pojęcia warto rozróżniać.
 
 **Shell**, czyli powłoka, to program, który interpretuje wpisane polecenia (np. `ls`, `cd`, `mkdir`) i uruchamia odpowiednie programy.
 
-**Bash** jest jednym z najpopularniejszych shelli używanych w Linuxie (Bourne Again SHell, który umożliwia m.in. wykonywanie skryptów, czyli plików z polecaniami).
+**Bash** (skrót od "Bourne Again SHell") jest jednym z najpopularniejszych shelli używanych w Linuxie (Bourne Again SHell, który umożliwia m.in. wykonywanie skryptów, czyli plików z polecaniami). Powstał w 1989 roku i jest rozwijany do dziś. Inne alternatywy to np. `zsh`, `fish`, `dash` czy `csh`.
 
 Schemat jest więc prosty:
 
@@ -67,9 +70,9 @@ Na Windows możemy spotkać m.in. PowerShell i Command Prompt (cmd). Możesz je 
 
 W Linuxie klikamy zwykle w ikonę terminala lub używamy skrótu `Ctrl + Alt + T`.
 
-Będąc pod Windows możesz korzystać z terminala Linux dzięki **WSL** (Windows Subsystem for Linux) albo w środowisku chmurowym **GitHub Codespaces**. Pierwsze rozwiązanie poprostu instaluje Linuxa w Windows, a drugie uruchamia Linuxa w ramach Visual Studio w chmurze przez przeglądarkę.
+Będąc pod Windows, możesz korzystać z terminala Linux dzięki **WSL** (Windows Subsystem for Linux) albo w środowisku chmurowym **GitHub Codespaces**, które natywnie obsługują Linux. Pierwsze rozwiązanie po prostu instaluje Linuxa w Windows, a drugie uruchamia Linuxa w ramach Visual Studio w chmurze przez przeglądarkę.
 
-MacOS ma wbudowany terminal i powłokę Bash. Warto jednak pamiętać, że MacOS nie jest Linuxem, a jedynie systemem uniksopodobnym.
+macOS ma wbudowany terminal i powłokę Bash. Warto jednak pamiętać, że macOS nie jest Linuxem, a jedynie systemem uniksopodobnym.
 
 ---
 
@@ -97,7 +100,7 @@ Przy pracy w terminalu jedno z najważniejszych pytań brzmi:
 
 > W jakim katalogu właśnie jestem?
 
-Jeśli coś „zniknęło” albo program nie znajduje pliku, bardzo często przyczyną jest praca w innym katalogu niż oczekiwaliśmy.
+Jeśli coś „zniknęło” albo program nie znajduje pliku, bardzo często przyczyną jest praca w innym katalogu, niż oczekiwaliśmy.
 
 ---
 
@@ -119,31 +122,24 @@ dane.csv
 wyniki
 ~~~
 
-Bardziej szczegółowy widok:
+Polecenia często mają postać:
 
-~~~bash
-ls -la
+~~~text
+polecenie opcje
 ~~~
 
-Opcja `-l` włącza widok szczegółowy, a `-a` pokazuje także pliki ukryte.
-
-Polecenia często mają postać:
+lub 
 
 ~~~text
 polecenie opcje argumenty
 ~~~
 
-Przykład:
+Przykład: wyświetl tylko pliki z rozszerzeniem `.txt`:
 
 ~~~bash
-ls -la wyniki
+ls *.txt
 ~~~
 
-Tutaj:
-
-- `ls` — polecenie,
-- `-la` — opcje,
-- `wyniki` — argument, czyli katalog, który chcemy obejrzeć.
 
 ---
 
@@ -229,7 +225,7 @@ pozostaje w bieżącym katalogu.
 
 ---
 
-# Tworzenie plików i katalogów
+# Tworzenie plików i katalogów z poziomu terminala
 
 ## `mkdir` — nowy katalog
 
@@ -320,19 +316,11 @@ rm -r stary_katalog
 
 > **Uwaga:** terminal zwykle nie przenosi takich plików do kosza. `rm` może usunąć dane bez prostego sposobu ich odzyskania.
 
-Nie wykonuj poleceń typu:
-
-~~~bash
-rm -rf ...
-~~~
-
-jeżeli nie rozumiesz dokładnie, jaki katalog zostanie usunięty.
-
 Podobna zasada dotyczy `sudo`: nie wklejaj do terminala poleceń administracyjnych znalezionych w Internecie lub wygenerowanych przez AI bez zrozumienia ich działania.
 
 ---
 
-# Czytanie plików
+# Czytanie plików z poziomu terminala
 
 ## `cat`
 
@@ -440,36 +428,6 @@ druga linia
 
 ---
 
-# Potoki — `|`
-
-Jedna z najważniejszych idei terminala polega na łączeniu małych narzędzi.
-
-Operator potoku `|` przekazuje wynik jednego polecenia jako wejście następnego.
-
-Schemat:
-
-~~~text
-polecenie A | polecenie B
-~~~
-
-Przykład:
-
-~~~bash
-seq 1 100 | wc -l
-~~~
-
-`seq 1 100` generuje liczby od 1 do 100, a `wc -l` liczy linie.
-
-Efekt:
-
-~~~text
-100
-~~~
-
-Nie musimy tworzyć pliku pośredniego. Wynik pierwszego programu przepływa bezpośrednio do drugiego.
-
----
-
 # Kilka bardzo przydatnych narzędzi
 
 ## `wc` — liczenie
@@ -561,73 +519,7 @@ Przykładowy wynik:
 
 ---
 
-# Mały przykład pracy z danymi
-
-Wygenerujmy liczby od 1 do 100:
-
-~~~bash
-seq 1 100 > numbers.txt
-~~~
-
-Sprawdźmy liczbę wierszy:
-
-~~~bash
-wc -l numbers.txt
-~~~
-
-Efekt:
-
-~~~text
-100 numbers.txt
-~~~
-
-Pierwsze pięć liczb:
-
-~~~bash
-head -n 5 numbers.txt
-~~~
-
-Efekt:
-
-~~~text
-1
-2
-3
-4
-5
-~~~
-
-Ostatnie trzy:
-
-~~~bash
-tail -n 3 numbers.txt
-~~~
-
-Efekt:
-
-~~~text
-98
-99
-100
-~~~
-
-Możemy policzyć sumę za pomocą `awk`:
-
-~~~bash
-awk '{s += $1} END {print s}' numbers.txt
-~~~
-
-Efekt:
-
-~~~text
-5050
-~~~
-
-Na tym etapie nie trzeba znać całego języka `awk`. Warto jednak zobaczyć, że terminal pozwala szybko połączyć małe narzędzia w użyteczny proces przetwarzania danych.
-
----
-
-## Nano, Kate - proste terminalowe edytory tekstu
+# Nano, Kate - proste terminalowe edytory tekstu
 
 `Nano` i `Kate` to proste edytory tekstu, które pomagają szybko modyfikować pliki konfiguracyjne, skrypty i krótkie notatki bez potrzeby uruchamiania pełnego środowiska graficznego. Są bardzo przydatne w pracy z terminalem, gdy chcemy od razu poprawić tekst lub dodać kilka linijek do pliku.
 
@@ -680,6 +572,18 @@ Koniec
 
 Skrypt jest więc **zapisanym przepisem na wykonanie serii poleceń**.
 
+Uwaga: w systemach Linux pliki wykonywalne mają specjalne uprawnienia. Aby uruchomić skrypt bezpośrednio, trzeba nadać mu uprawnienia wykonywalności:
+
+~~~bash
+chmod +x hello.sh
+~~~
+
+Dopiero wtedy możemy uruchomić go jako:
+
+~~~bash
+./hello.sh
+~~~
+
 ---
 
 ## Zmienne
@@ -711,7 +615,7 @@ n = 100
 
 ---
 
-## Mały przykład pracy w plikami
+## Mały przykład pracy z plikami
 
 Utworzenie 10 plików `plik1.txt`, `plik2.txt`, …, `plik10.txt`:
 
@@ -720,6 +624,23 @@ for i in $(seq 1 10); do
     touch plik$i.txt
 done
 ~~~
+
+Co powstało?
+
+~~~text
+plik1.txt
+plik2.txt
+plik3.txt
+plik4.txt
+plik5.txt
+plik6.txt
+plik7.txt
+plik8.txt
+plik9.txt
+plik10.txt
+~~~
+
+---
 
 # WSL
 
@@ -796,7 +717,7 @@ Linux:
 /home/student/projekt
 ~~~
 
-W Linux separatorem katalogów jest ukośnik:
+W Linuxie separatorem katalogów jest ukośnik:
 
 ~~~text
 /
@@ -811,7 +732,7 @@ Wynik.txt
 wynik.txt
 ~~~
 
-są w Linux dwoma różnymi plikami.
+są w Linuxie dwoma różnymi plikami.
 
 ---
 
@@ -821,4 +742,6 @@ są w Linux dwoma różnymi plikami.
 - [Microsoft Learn — Windows Subsystem for Linux](https://learn.microsoft.com/windows/wsl/)
 - [Microsoft Learn — podstawowe polecenia WSL](https://learn.microsoft.com/windows/wsl/basic-commands)
 
----
+# Zadania
+
+Tak naprawdę naucczenie się pracy w terminalu wymaga praktyki. Zadania przygotowane równolegle do tego bloku pozwolą Ci ćwiczyć polecenia i zrozumieć, jak działa terminal.

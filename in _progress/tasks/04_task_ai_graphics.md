@@ -90,3 +90,11 @@ Do [`07_handwritten_notes/`](../solutions/04_sol_ai/07_handwritten_notes/) dodaj
 ## Ostateczna kontrola
 
 Przed wykonaniem Commit & Push upewnij się, że wszystkie wymagane obrazy są czytelne, nazwy plików są poprawne, a w przypadku pracy naukowej nie pojawiają się **zmyślone lub błędne informacje**. Do wyników nie dołączaj przypadkowych zrzutów całych rozmów — plik `prompts.md` powinien dokumentować istotne decyzje i poprawki.
+
+# Pomysły
+
+Screenshot i przycięcie obrazów w celu uzyskania czytelnych fragmentów.
+
+Kirchof's laws for circuit analysis.
+
+Pseudotablica i notatki ręczne.

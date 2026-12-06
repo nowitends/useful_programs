@@ -1,4 +1,4 @@
-# Grafika naukowa i użytkowa
+# 07. Grafika naukowa i użytkowa
 
 Grafika w pracy naukowej może być wykresem danych, schematem aparatury, diagramem zależności, ilustracją koncepcyjną albo elementem prezentacji. Nie każdą grafikę tworzymy tym samym narzędziem.
 
@@ -7,7 +7,7 @@ Grafika w pracy naukowej może być wykresem danych, schematem aparatury, diagra
 | **Inkscape** | grafika wektorowa, schematy, diagramy |
 | **IrfanView** | konwersja, skalowanie i operacje wsadowe |
 | **AI image tools** | ilustracje koncepcyjne, warianty i infografiki |
-| **TikZ** oraz **TikZiT**| diagramy zintegrowane z LaTeX-em oraz wizualna edycja wybranych diagramów TikZ |
+| **TikZ** oraz **TikZiT** | diagramy zintegrowane z LaTeX-em oraz wizualna edycja wybranych diagramów TikZ |
 
 ---
 
@@ -31,7 +31,6 @@ Obraz:
 ~~~text
 1200 × 800 px
 ~~~
-
 ma 1200 pikseli w poziomie i 800 w pionie.
 
 Raster dobrze nadaje się do:
@@ -87,7 +86,7 @@ Dlatego grafikę wektorową można zwykle skalować bez utraty ostrości.
 
 Dobra zasada:
 
-> Jeśli grafika składa się głównie z linii, tekstu i prostych kształtów, warto rozważyć format wektorowy.
+> Jeśli grafika składa się głównie z linii, tekstu i prostych kształtów, warto rozważyć format wektorowy lub PNG.
 
 ---
 
@@ -175,15 +174,13 @@ Po otwarciu w przeglądarce zobaczymy okrąg i tekst.
 
 PDF może przechowywać grafikę wektorową.
 
-Przykład z Matplotlib:
+Przykład komendy eksportu z Matplotlib:
 
 ~~~python
 plt.savefig("plot.pdf")
 ~~~
 
-Taki wykres może zachować ostre linie i tekst przy powiększaniu.
-
-Nie każdy PDF jest jednak automatycznie wektorowy. PDF może również zawierać zwykły raster.
+Taki wykres może zachować ostre linie i tekst przy powiększaniu. Nie każdy PDF jest jednak automatycznie wektorowy. PDF może również zawierać zwykły raster.
 
 ---
 
@@ -191,7 +188,7 @@ Nie każdy PDF jest jednak automatycznie wektorowy. PDF może również zawiera�
 
 ## Co to jest Inkscape?
 
-**Inkscape** jest edytorem grafiki wektorowej. Jego podstawowym formatem jest SVG.
+**Inkscape** (https://inkscape.org/) jest edytorem grafiki wektorowej. Jego podstawowym formatem jest SVG.
 
 Nadaje się bardzo dobrze do:
 
@@ -237,7 +234,7 @@ Trzy prawie równo ustawione elementy wyglądają gorzej niż trzy dokładnie wy
 
 ## Grupowanie
 
-Kilka elementów można połączyć w grupę.
+Kilka elementów można połączyć w grupę i potem wspólnie przesuwać. Skrót klawiszowy to `Ctrl+G`. Rozgrupowanie odbywa się skrótem `Ctrl+Shift+G`.
 
 Przykład:
 
@@ -277,6 +274,13 @@ Warto umieć:
 - zmienić kształt krzywej,
 - zamknąć ścieżkę.
 
+Skróty klawiszowe przy pracy z krzywymi i węzłami:
+
+- `N` — dodaj węzeł,
+- `F1` — przesuwanie węzłów,
+- `F2` — edycja krzywych,
+- `Shift+Ctrl+C` — zamknij ścieżkę.
+  
 ---
 
 # Tekst w grafice
@@ -302,13 +306,7 @@ diagram.pdf
 diagram.png
 ~~~
 
-SVG zachowujemy jako źródło edytowalne.
-
-PDF może trafić do LaTeX-a.
-
-PNG może być użyty na stronie WWW lub w prezentacji.
-
-Nie warto zachowywać wyłącznie PNG, jeśli oryginalna grafika powstała jako wektor.
+Mamy możliwość wyboru formatu w zależności od potrzeb: SVG zachowujemy jako źródło edytowalne, PDF może trafić do LaTeX-a, PNG może być użyty na stronie WWW lub w prezentacji.
 
 ---
 
@@ -317,21 +315,6 @@ Nie warto zachowywać wyłącznie PNG, jeśli oryginalna grafika powstała jako 
 - [Inkscape — Tutorials](https://inkscape.org/learn/tutorials/)
 - [Inkscape — Learn](https://inkscape.org/learn/)
 - [Inkscape Manual](https://inkscape-manuals.readthedocs.io/)
-
----
-
-# Grafika naukowa ma przekazywać informację
-
-Przed przygotowaniem rysunku warto odpowiedzieć:
-
-1. Co odbiorca ma zrozumieć?
-2. Który element jest najważniejszy?
-3. Czy podpisy są czytelne?
-4. Czy strzałki mają jednoznaczny sens?
-5. Czy kolory są potrzebne?
-6. Czy rysunek można zrozumieć bez ustnego komentarza?
-
-Estetyka jest ważna, ale nie powinna utrudniać odczytania informacji.
 
 ---
 
@@ -360,19 +343,15 @@ Jeżeli model wygeneruje wykres, mapę, zdjęcie aparatury albo strukturę techn
 Bezpieczniejszy przykład:
 
 ~~~text
-Wygeneruj minimalistyczną ilustrację
-koncepcyjną pokazującą przepływ:
+Wygeneruj minimalistyczną ilustrację koncepcyjną pokazującą przepływ:
 dane → analiza → wynik.
 ~~~
 
 Ryzykowny przykład:
 
 ~~~text
-Wygeneruj wykres wyników eksperymentu,
-którego danych nie posiadamy.
+Wygeneruj wykres wyników eksperymentu, którego danych nie posiadamy.
 ~~~
-
-Dane powinny wynikać z pomiaru, obliczenia albo jawnego modelu, a nie z preferencji generatora obrazu.
 
 ---
 
@@ -384,8 +363,7 @@ Przykład:
 
 ~~~text
 Cel:
-ilustracja koncepcyjna do slajdu
-o analizie danych.
+ilustracja koncepcyjna do slajdu o analizie danych.
 
 Kompozycja:
 laptop po lewej,
@@ -393,15 +371,10 @@ wykres liniowy po prawej,
 między nimi jedna strzałka.
 
 Styl:
-minimalistyczna grafika,
-jasne tło,
-bez fotorealizmu.
+minimalistyczna grafika, jasne tło, bez fotorealizmu.
 
 Ograniczenia:
-bez dodatkowego tekstu,
-bez logo,
-bez znaków wodnych,
-bez liczb udających dane.
+bez dodatkowego tekstu, bez logo, bez znaków wodnych, bez liczb udających dane.
 
 Format:
 poziomy 16:9.
@@ -441,13 +414,12 @@ ai_image.png
 ai_review.md
 ~~~
 
-W review zapisujemy:
+Dzięki temu trzy lata temu można było już tworzyć widowiskowe grafiki: 
 
-- cel,
-- mocne strony wyniku,
-- błędy,
-- wykonane poprawki,
-- ocenę, czy obraz mógłby zostać pomylony z wynikiem naukowym.
+- [https://www.instagram.com/remigiuszdurka2024/](https://www.instagram.com/remigiuszdurka2024/).
+
+Aktualnie możliwe jest generowanie grafiki, zaznaczanie fragmentów, edycja elementów — coś, co kiedyś wymagało biegłości Photoshopa, a teraz można zrobić w kilka sekund przy pomocy AI.
+
 
 ---
 
@@ -495,7 +467,7 @@ czyli:
 1200 × 800 px
 ~~~
 
----
+**Instrukcja:** Menu "Image" → "Resize/Resample" i wprowadź nowe wymiary.
 
 ## Konwersja
 
@@ -508,6 +480,8 @@ obraz.jpg → obraz.png
 nie jest konwersją formatu.
 
 Program musi rzeczywiście odczytać dane w jednym formacie i zapisać je w drugim.
+
+**Instrukcja:** Menu "File" → "Save As" i wybierz nowy format pliku.
 
 ---
 
@@ -530,6 +504,12 @@ small_03.png
 ~~~
 
 To bardzo praktyczne przy przygotowaniu wielu grafik do strony lub prezentacji.
+
+**Instrukcja:** Menu "File" → "Batch Conversion/Rename" i wybierz operację oraz pliki do przetworzenia.
+
+Opcje z menu "Batch Conversion/Rename" pozwalają na wybór formatu docelowego, zmianę rozmiaru, dodanie prefiksów lub sufiksów do nazw plików i inne operacje wsadowe.
+
+Z zaawansowanymi opcjami można również ustawić filtry, zmienić jakość kompresji i inne parametry przetwarzania wsadowego, w tym zamianę na czarno-białe lub dodanie podpisów do obrazów.
 
 ---
 
@@ -673,318 +653,4 @@ Materiały:
 | szybka ręczna korekta położenia | Inkscape |
 | diagram węzły–krawędzie | TikZ / TikZiT |
 
-Nie ma jednego narzędzia najlepszego do wszystkiego.
-
----
-
-# Hybrydowy workflow
-
-Przykład:
-
-~~~text
-Python
-  ↓
-wykres PDF
-  ↓
-Inkscape
-  ↓
-dodanie strzałek i opisów
-  ↓
-final_figure.svg
-  ↓
-final_figure.pdf
-  ↓
-LaTeX
-~~~
-
-Podczas ręcznej edycji nie wolno zmieniać znaczenia danych.
-
-Przesunięcie podpisu jest czymś innym niż przesunięcie punktu pomiarowego.
-
----
-
-# Zadania dla studenta
-
-Wszystkie rozwiązania umieść w folderze:
-
-~~~text
-zadania/07_grafika_naukowa_uzytkowa/
-~~~
-
-Po wykonaniu zadań folder powinien zawierać:
-
-~~~text
-zadania/07_grafika_naukowa_uzytkowa/
-├── README.md
-├── diagram.svg
-├── diagram.pdf
-├── diagram.png
-├── raster_report.md
-├── batch/
-│   ├── small_01.png
-│   ├── small_02.png
-│   └── small_03.png
-├── ai_prompt.md
-├── ai_image.png
-├── ai_review.md
-├── tikz_diagram.tex
-├── tikz_diagram.pdf
-└── comparison.md
-~~~
-
-Nie zmieniaj nazw wymaganych plików.
-
----
-
-## Zadanie 1. Diagram wektorowy w Inkscape
-
-Przygotuj diagram:
-
-~~~text
-Dane → Analiza → Wynik
-~~~
-
-Diagram ma zawierać:
-
-- trzy prostokąty,
-- trzy podpisy,
-- dwie strzałki,
-- równe odstępy,
-- wyrównane elementy,
-- jasne tło.
-
-Zapisz źródło jako:
-
-~~~text
-diagram.svg
-~~~
-
-Następnie wyeksportuj:
-
-~~~text
-diagram.pdf
-diagram.png
-~~~
-
-PNG ma mieć szerokość co najmniej:
-
-~~~text
-1200 px
-~~~
-
-### Sprawdzenie
-
-Będzie można sprawdzić trzy formaty, strukturę SVG, obecność tekstów i wymiary PNG.
-
----
-
-## Zadanie 2. Raster i operacja wsadowa
-
-W folderze zadania otrzymasz trzy obrazy źródłowe.
-
-Za pomocą IrfanView wykonaj operację wsadową:
-
-- format wynikowy: PNG,
-- szerokość: `800 px`,
-- zachowanie proporcji.
-
-Zapisz:
-
-~~~text
-batch/small_01.png
-batch/small_02.png
-batch/small_03.png
-~~~
-
-Utwórz `raster_report.md` z tabelą:
-
-~~~markdown
-| Plik | Rozmiar przed | Rozmiar po |
-| --- | --- | --- |
-| 01 | ... | ... |
-| 02 | ... | ... |
-| 03 | ... | ... |
-~~~
-
-Pod tabelą odpowiedz:
-
-1. Dlaczego zmiana `.jpg` na `.png` przez przemianowanie pliku nie jest konwersją?
-2. Co dzieje się z małym rastrem przy dużym powiększeniu?
-3. Dlaczego przy zmianie szerokości zwykle zachowujemy proporcje?
-
-### Sprawdzenie
-
-Automat będzie mógł odczytać wymiary wynikowych PNG i sprawdzić szerokość `800 px`.
-
----
-
-## Zadanie 3. Kontrolowana grafika AI
-
-W folderze zadania znajdzie się plik:
-
-~~~text
-ai_image.png
-~~~
-
-Na początku będzie to obraz zastępczy przeznaczony do nadpisania.
-
-Wygeneruj ilustrację koncepcyjną:
-
-~~~text
-dane → analiza → wynik
-~~~
-
-Wymagania:
-
-- styl minimalistyczny,
-- jasne tło,
-- pozioma kompozycja,
-- bez logotypów,
-- bez przypadkowych napisów,
-- bez liczb udających dane,
-- bez znaków wodnych.
-
-Zapisz dokładnie użyty prompt w:
-
-~~~text
-ai_prompt.md
-~~~
-
-Wynik zapisz pod tą samą nazwą:
-
-~~~text
-ai_image.png
-~~~
-
-Następnie utwórz `ai_review.md`:
-
-~~~markdown
-# Review grafiki AI
-
-## Cel
-
-...
-
-## Co model zrobił dobrze?
-
-...
-
-## Co wymagało poprawy?
-
-...
-
-## Czy obraz może zostać pomylony z wynikiem naukowym?
-
-...
-
-## Ostateczna decyzja
-
-...
-~~~
-
-### Sprawdzenie
-
-Będzie można sprawdzić, czy prompt istnieje, obraz zastępczy został nadpisany oraz czy review zawiera wymagane sekcje.
-
----
-
-## Zadanie 4. Ten sam diagram w TikZ
-
-Utwórz `tikz_diagram.tex` przedstawiający:
-
-~~~text
-Dane → Analiza → Wynik
-~~~
-
-Możesz zacząć od:
-
-~~~latex
-\documentclass{standalone}
-
-\usepackage{tikz}
-
-\begin{document}
-
-\begin{tikzpicture}[
-    box/.style={
-        draw,
-        rounded corners,
-        minimum width=2.5cm,
-        minimum height=1cm
-    }
-]
-
-\node[box] (data) at (0,0) {Dane};
-\node[box] (analysis) at (4,0) {Analiza};
-\node[box] (result) at (8,0) {Wynik};
-
-\draw[->] (data) -- (analysis);
-\draw[->] (analysis) -- (result);
-
-\end{tikzpicture}
-
-\end{document}
-~~~
-
-Skompiluj:
-
-~~~bash
-pdflatex tikz_diagram.tex
-~~~
-
-i zachowaj:
-
-~~~text
-tikz_diagram.pdf
-~~~
-
-### Sprawdzenie
-
-Będzie można policzyć trzy `\node`, dwie `\draw` i spróbować ponownie skompilować źródło.
-
----
-
-## Zadanie 5. Inkscape kontra TikZ
-
-Utwórz `comparison.md`.
-
-Dodaj tabelę:
-
-~~~markdown
-| Cecha | Inkscape | TikZ |
-| --- | --- | --- |
-| sposób edycji | ... | ... |
-| wersjonowanie w Git | ... | ... |
-| matematyka | ... | ... |
-| szybkie przesuwanie elementów | ... | ... |
-| ponowne użycie stylu | ... | ... |
-~~~
-
-Następnie odpowiedz w 5–8 zdaniach:
-
-> Którego narzędzia użyłbyś do schematu aparatury, a którego do diagramu matematycznego w artykule? Dlaczego?
-
-Nie ma jednej obowiązkowej odpowiedzi. Liczy się uzasadnienie.
-
----
-
-## Zadanie 6. README bloku
-
-Utwórz `README.md`.
-
-Powinien zawierać:
-
-- definicję grafiki rastrowej,
-- definicję grafiki wektorowej,
-- tabelę porównującą PNG, JPG, SVG i PDF,
-- osadzony `diagram.png`,
-- link do `diagram.svg`,
-- link do `diagram.pdf`,
-- osadzony `ai_image.png`,
-- link do `ai_prompt.md`,
-- link do `tikz_diagram.tex`,
-- link do `tikz_diagram.pdf`,
-- link do `comparison.md`,
-- checklistę zadań.
-
-Dodaj zdanie wyjaśniające, dlaczego grafiki AI nie należy przedstawiać jako wyniku pomiaru lub obliczenia.
+Do niedawna nie było jednego narzędzia najlepszego do wszystkiego.Tera AI może wygenerować zarówno grafikę rastrową, jak i wektorową, a nawet kod TikZ.
